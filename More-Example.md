@@ -21,6 +21,8 @@ Depth Offset allows Rim Light's width to remain consistent in screen space.
 
 ![](https://github.com/DeJhon-Huang/FernNPR/blob/master/DocAssets/DepthOffsetRim.jpg)
 
+https://user-images.githubusercontent.com/18584942/237942201-526214a8-f944-47f9-ad53-d17fdb3f9605.mp4
+
 ### Edge Detection Outline
 
 https://user-images.githubusercontent.com/18584942/218262271-ea9615c9-b935-4189-b568-68d89e763aa1.mp4
