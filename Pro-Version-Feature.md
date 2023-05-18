@@ -24,6 +24,9 @@
 
 # Other features and optimizations
 
+* New UI
+![image](https://github.com/FernRender/FernNPR/assets/18584942/b7347581-0931-4603-9e9f-4a2b3246b013)
+
 * Uber Shader - Screen Depth Rim light optimization
 
 * Graph operation efficiency optimization
