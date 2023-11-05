@@ -1,7 +1,7 @@
-Welcome to the FernNPR wiki! This is the official documentation for the open-source project developed by DeJhon Huang. In this wiki, you will find detailed information on how to use and contribute to FernNPR.
+Welcome to the FernRender wiki! This is the official documentation for the open-source project developed by DeJhon Huang. In this wiki, you will find detailed information on how to use and contribute to FernNPR.
 
-FernNPR is a library for non-photorealistic rendering (NPR) in Unity. It offers a variety of NPR techniques, Character Renderering, Environmental Art, and Stable Diffusion!
+FernRender is a powerful rendering library that implements NPR and PBR rendering in Unity, and will include more features in the future.
 
-Whether you are a seasoned developer or a newcomer to the world of NPR, this wiki has something for you. We hope that you find it informative and helpful.
+Due to time constraints, this wiki cannot be completed yet. If you have any questions, please submit an issue.
 
-Thank you for using FernNPR!
+Thank you for using FernRender!
