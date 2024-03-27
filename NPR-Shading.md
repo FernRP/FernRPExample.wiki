@@ -1,10 +1,3 @@
-# Micro Grain BRDF
-https://github.com/FernRender/FernRender/assets/18584942/444b8623-6313-4d08-849b-afd3ede81ffe
-
-***
-
-# NPR Example
-
 ## Angle Ring Specular
 
 https://user-images.githubusercontent.com/18584942/218261848-3d283271-2154-45cc-954f-cc34aa2f77a2.mp4
@@ -28,10 +21,6 @@ Depth Offset allows Rim Light's width to remain consistent in screen space.
 ![](https://github.com/DeJhon-Huang/FernNPR/blob/master/DocAssets/DepthOffsetRim.jpg)
 
 https://user-images.githubusercontent.com/18584942/237942201-526214a8-f944-47f9-ad53-d17fdb3f9605.mp4
-
-## Edge Detection Outline
-
-https://user-images.githubusercontent.com/18584942/218262271-ea9615c9-b935-4189-b568-68d89e763aa1.mp4
 
 ## Eyebrow 
 
